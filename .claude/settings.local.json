@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx vite *)",
+      "Bash(ln -sf ../Assets /Users/user/Desktop/cafe3/public/Assets)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl *)",
+      "Bash(identify /Users/user/Desktop/cafe3/Assets/divider.png)"
+    ]
+  }
+}
